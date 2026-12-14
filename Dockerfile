@@ -1,6 +1,6 @@
 # Copyright (c) 2026, Regents of the University of Michigan. All rights reserved.
 # See LICENSE.txt for details.
-FROM ruby:4.0@sha256:4de17567bc750e8a509fd2181e5c5eda3137bbb635b046943277c90271e4ec1c AS data
+FROM ruby:4.0@sha256:d5115d88dd8b35eaea515d02f12c29aba5d2c4db287016914201b2f008a76476 AS data
 
 ARG UID=1000
 ARG GID=1000
